@@ -1,0 +1,24 @@
+{
+  "name": "cube",
+  "version": "1.0.0",
+  "description": "A CLI tool that animates a 3D rotating cube in the terminal",
+  "type": "module",
+  "main": "src/index.ts",
+  "bin": {
+    "cube": "src/index.ts"
+  },
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch src/index.ts"
+  },
+  "keywords": [
+    "cli",
+    "3d",
+    "cube",
+    "animation",
+    "terminal"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
